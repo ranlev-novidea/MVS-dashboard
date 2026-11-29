@@ -1,7 +1,77 @@
 {
-  "lastUpdated": "2026-11-29T11:31:46.197Z",
-  "totalTickets": 91,
+  "lastUpdated": "2026-11-29T19:57:35.086Z",
+  "totalTickets": 94,
   "tickets": [
+    {
+      "key": "MVS-4870",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4869",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4868",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4867",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4866",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4862",
+      "parent": "MVS-1104",
+      "parentName": "MVS - Risk Mortgage Operation Processes ",
+      "priority": "1 - Critical",
+      "status": "In Development",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Simona Shifrin"
+    },
+    {
+      "key": "MVS-4860",
+      "parent": "MVS-1500",
+      "parentName": "בקרת גביה/פרמיה ראשונה",
+      "priority": "1 - Critical",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
+    },
     {
       "key": "MVS-4859",
       "parent": "MVS-1500",
@@ -10,27 +80,27 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4857",
       "parent": "MVS-1500",
       "parentName": "בקרת גביה/פרמיה ראשונה",
       "priority": "1 - Critical",
-      "status": "Queue",
+      "status": "Failed QA",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4855",
       "parent": "MVS-1500",
       "parentName": "בקרת גביה/פרמיה ראשונה",
       "priority": "1 - Critical",
-      "status": "Queue",
+      "status": "Failed QA",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4846",
@@ -91,16 +161,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
-    },
-    {
-      "key": "MVS-4833",
-      "parent": "MVS-1500",
-      "parentName": "בקרת גביה/פרמיה ראשונה",
-      "priority": "1 - Critical",
-      "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4832",
@@ -183,23 +243,13 @@
       "assignee": null
     },
     {
-      "key": "MVS-4797",
-      "parent": "MVS-2990",
-      "parentName": "החזרת צעד מסוכן - אפיון חדש",
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
       "key": "MVS-4785",
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 10,
+      "remaining": 10,
       "assignee": null
     },
     {
@@ -211,6 +261,16 @@
       "effort": 0,
       "remaining": 0,
       "assignee": "Simona Shifrin"
+    },
+    {
+      "key": "MVS-4770",
+      "parent": "MVS-2990",
+      "parentName": "החזרת צעד מסוכן - אפיון חדש",
+      "priority": "3 - Medium",
+      "status": "Failed QA",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4748",
@@ -288,8 +348,8 @@
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 7.04,
+      "remaining": 7.04,
       "assignee": null
     },
     {
@@ -298,8 +358,8 @@
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 4,
+      "remaining": 4,
       "assignee": null
     },
     {
@@ -308,8 +368,8 @@
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 4,
+      "remaining": 4,
       "assignee": null
     },
     {
@@ -633,16 +693,6 @@
       "assignee": "Natan Dolev"
     },
     {
-      "key": "MVS-4094",
-      "parent": "MVS-757",
-      "parentName": "IFN - תיוק קבצים",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Haim Hatuka"
-    },
-    {
       "key": "MVS-3975",
       "parent": "MVS-50",
       "parentName": "תשתית",
@@ -653,23 +703,13 @@
       "assignee": "Shira Sapir Halili"
     },
     {
-      "key": "MVS-3876",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 8,
-      "remaining": 8,
-      "assignee": null
-    },
-    {
       "key": "MVS-3764",
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 8,
+      "remaining": 8,
       "assignee": null
     },
     {
@@ -708,19 +748,9 @@
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 2,
+      "remaining": 2,
       "assignee": null
-    },
-    {
-      "key": "MVS-3711",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "2 - High",
-      "status": "In Development",
-      "effort": 8,
-      "remaining": 3.75,
-      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-3710",
@@ -738,8 +768,8 @@
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 4,
+      "remaining": 4,
       "assignee": null
     },
     {
@@ -748,8 +778,8 @@
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 6,
+      "remaining": 6,
       "assignee": null
     },
     {
@@ -768,8 +798,8 @@
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 10,
+      "remaining": 10,
       "assignee": null
     },
     {
@@ -778,8 +808,8 @@
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 5.52,
+      "remaining": 5.52,
       "assignee": null
     },
     {
