@@ -1,11 +1,21 @@
 {
-  "lastUpdated": "2026-11-30T01:51:36.737Z",
-  "totalTickets": 94,
+  "lastUpdated": "2026-11-30T11:06:04.862Z",
+  "totalTickets": 93,
   "tickets": [
     {
+      "key": "MVS-4874",
+      "parent": "MVS-50",
+      "parentName": "תשתית",
+      "priority": "1 - Critical",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
       "key": "MVS-4870",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1104",
+      "parentName": "MVS - Risk Mortgage Operation Processes ",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -14,8 +24,8 @@
     },
     {
       "key": "MVS-4869",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1104",
+      "parentName": "MVS - Risk Mortgage Operation Processes ",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -24,29 +34,9 @@
     },
     {
       "key": "MVS-4868",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4867",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4866",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
+      "parent": "MVS-1104",
+      "parentName": "MVS - Risk Mortgage Operation Processes ",
+      "priority": "1 - Critical",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
@@ -77,27 +67,7 @@
       "parent": "MVS-1500",
       "parentName": "בקרת גביה/פרמיה ראשונה",
       "priority": "1 - Critical",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
-      "key": "MVS-4857",
-      "parent": "MVS-1500",
-      "parentName": "בקרת גביה/פרמיה ראשונה",
-      "priority": "1 - Critical",
-      "status": "Failed QA",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
-      "key": "MVS-4855",
-      "parent": "MVS-1500",
-      "parentName": "בקרת גביה/פרמיה ראשונה",
-      "priority": "1 - Critical",
-      "status": "Failed QA",
+      "status": "In Development",
       "effort": 0,
       "remaining": 0,
       "assignee": "Shira Sapir Halili"
@@ -106,7 +76,7 @@
       "key": "MVS-4846",
       "parent": "MVS-1500",
       "parentName": "בקרת גביה/פרמיה ראשונה",
-      "priority": "3 - Medium",
+      "priority": "1 - Critical",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
@@ -137,10 +107,10 @@
       "parent": null,
       "parentName": null,
       "priority": "1 - Critical",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Haim Hatuka"
     },
     {
       "key": "MVS-4836",
@@ -241,6 +211,16 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
+    },
+    {
+      "key": "MVS-4797",
+      "parent": "MVS-2990",
+      "parentName": "החזרת צעד מסוכן - אפיון חדש",
+      "priority": "2 - High",
+      "status": "Pause",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Haim Hatuka"
     },
     {
       "key": "MVS-4785",
@@ -701,6 +681,16 @@
       "effort": 2.48,
       "remaining": 2.23,
       "assignee": "Shira Sapir Halili"
+    },
+    {
+      "key": "MVS-3876",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "2 - High",
+      "status": "In Development",
+      "effort": 8,
+      "remaining": 8,
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-3764",
