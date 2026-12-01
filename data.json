@@ -1,7 +1,47 @@
 {
-  "lastUpdated": "2026-11-30T11:06:04.862Z",
-  "totalTickets": 93,
+  "lastUpdated": "2026-12-01T01:07:42.031Z",
+  "totalTickets": 96,
   "tickets": [
+    {
+      "key": "MVS-4883",
+      "parent": null,
+      "parentName": null,
+      "priority": "2 - High",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4882",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4881",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4876",
+      "parent": "MVS-315",
+      "parentName": "בקרה מול יצרן",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Inna Miller Sherman"
+    },
     {
       "key": "MVS-4874",
       "parent": "MVS-50",
@@ -67,9 +107,19 @@
       "parent": "MVS-1500",
       "parentName": "בקרת גביה/פרמיה ראשונה",
       "priority": "1 - Critical",
-      "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
+      "status": "Failed QA",
+      "effort": 4.96,
+      "remaining": 3.21,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
+      "key": "MVS-4854",
+      "parent": "MVS-1104",
+      "parentName": "MVS - Risk Mortgage Operation Processes ",
+      "priority": "1 - Critical",
+      "status": "Failed QA",
+      "effort": 3.04,
+      "remaining": 1.29,
       "assignee": "Shira Sapir Halili"
     },
     {
@@ -243,16 +293,6 @@
       "assignee": "Simona Shifrin"
     },
     {
-      "key": "MVS-4770",
-      "parent": "MVS-2990",
-      "parentName": "החזרת צעד מסוכן - אפיון חדש",
-      "priority": "3 - Medium",
-      "status": "Failed QA",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
       "key": "MVS-4748",
       "parent": null,
       "parentName": null,
@@ -313,7 +353,7 @@
       "assignee": null
     },
     {
-      "key": "MVS-4706",
+      "key": "MVS-4707",
       "parent": null,
       "parentName": null,
       "priority": "3 - Medium",
@@ -683,16 +723,6 @@
       "assignee": "Shira Sapir Halili"
     },
     {
-      "key": "MVS-3876",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "2 - High",
-      "status": "In Development",
-      "effort": 8,
-      "remaining": 8,
-      "assignee": "Idan Abutbul"
-    },
-    {
       "key": "MVS-3764",
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
@@ -749,7 +779,7 @@
       "priority": "2 - High",
       "status": "Pause",
       "effort": 4.96,
-      "remaining": 1.03,
+      "remaining": 0.28,
       "assignee": "Idan Abutbul"
     },
     {
