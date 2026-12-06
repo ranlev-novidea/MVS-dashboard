@@ -1,16 +1,76 @@
 {
-  "lastUpdated": "2026-12-06T01:29:38.950Z",
-  "totalTickets": 89,
+  "lastUpdated": "2026-12-06T09:55:11.426Z",
+  "totalTickets": 95,
   "tickets": [
     {
-      "key": "MVS-4920",
+      "key": "MVS-4927",
       "parent": null,
       "parentName": null,
+      "priority": "1 - Critical",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4926",
+      "parent": "MVS-1458",
+      "parentName": "הסבות",
       "priority": "2 - High",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
       "assignee": null
+    },
+    {
+      "key": "MVS-4925",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Yehudit Kahaner"
+    },
+    {
+      "key": "MVS-4924",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Yehudit Kahaner"
+    },
+    {
+      "key": "MVS-4923",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Yehudit Kahaner"
+    },
+    {
+      "key": "MVS-4922",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Yehudit Kahaner"
+    },
+    {
+      "key": "MVS-4920",
+      "parent": "MVS-1458",
+      "parentName": "הסבות",
+      "priority": "1 - Critical",
+      "status": "In Development",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Haim Hatuka"
     },
     {
       "key": "MVS-4914",
@@ -23,14 +83,14 @@
       "assignee": null
     },
     {
-      "key": "MVS-4903",
-      "parent": "MVS-1104",
-      "parentName": "MVS - Risk Mortgage Operation Processes ",
-      "priority": "3 - Medium",
-      "status": "Queue",
+      "key": "MVS-4912",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "2 - High",
+      "status": "Failed QA",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Yehudit Kahaner"
     },
     {
       "key": "MVS-4899",
@@ -97,10 +157,10 @@
       "parent": "MVS-1104",
       "parentName": "MVS - Risk Mortgage Operation Processes ",
       "priority": "1 - Critical",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4869",
