@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T09:55:11.426Z",
-  "totalTickets": 95,
+  "lastUpdated": "2026-12-06T18:33:02.353Z",
+  "totalTickets": 92,
   "tickets": [
     {
-      "key": "MVS-4927",
-      "parent": null,
-      "parentName": null,
-      "priority": "1 - Critical",
+      "key": "MVS-4936",
+      "parent": "MVS-1458",
+      "parentName": "הסבות",
+      "priority": "2 - High",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
@@ -61,16 +61,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": "Yehudit Kahaner"
-    },
-    {
-      "key": "MVS-4920",
-      "parent": "MVS-1458",
-      "parentName": "הסבות",
-      "priority": "1 - Critical",
-      "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Haim Hatuka"
     },
     {
       "key": "MVS-4914",
@@ -151,16 +141,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
-    },
-    {
-      "key": "MVS-4870",
-      "parent": "MVS-1104",
-      "parentName": "MVS - Risk Mortgage Operation Processes ",
-      "priority": "1 - Critical",
-      "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4869",
@@ -427,7 +407,7 @@
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 4,
       "remaining": 4,
       "assignee": "Haim Hatuka"
@@ -771,16 +751,6 @@
       "effort": 2,
       "remaining": 2,
       "assignee": null
-    },
-    {
-      "key": "MVS-3707",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 4,
-      "remaining": 4,
-      "assignee": "Haim Hatuka"
     },
     {
       "key": "MVS-3706",
