@@ -1,17 +1,7 @@
 {
-  "lastUpdated": "2026-12-07T09:40:27.241Z",
-  "totalTickets": 91,
+  "lastUpdated": "2026-12-07T23:36:49.768Z",
+  "totalTickets": 89,
   "tickets": [
-    {
-      "key": "MVS-4937",
-      "parent": "MVS-1500",
-      "parentName": "בקרת גביה/פרמיה ראשונה",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Idan Abutbul"
-    },
     {
       "key": "MVS-4936",
       "parent": "MVS-1458",
@@ -173,6 +163,16 @@
       "assignee": "Simona Shifrin"
     },
     {
+      "key": "MVS-4853",
+      "parent": "MVS-4851",
+      "parentName": "Custom Email Service (NCES) Implementation",
+      "priority": "3 - Medium",
+      "status": "In Development",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Yehudit Kahaner"
+    },
+    {
       "key": "MVS-4839",
       "parent": "MVS-135",
       "parentName": "טכני טיפול בריג'קט מיצרן",
@@ -303,16 +303,6 @@
       "assignee": "Haim Hatuka"
     },
     {
-      "key": "MVS-4785",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 10,
-      "remaining": 10,
-      "assignee": null
-    },
-    {
       "key": "MVS-4774",
       "parent": "MVS-1500",
       "parentName": "בקרת גביה/פרמיה ראשונה",
@@ -401,16 +391,6 @@
       "effort": 7.04,
       "remaining": 7.04,
       "assignee": null
-    },
-    {
-      "key": "MVS-4692",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 4,
-      "remaining": 4,
-      "assignee": "Haim Hatuka"
     },
     {
       "key": "MVS-4663",
@@ -663,6 +643,16 @@
       "assignee": null
     },
     {
+      "key": "MVS-4244",
+      "parent": "MVS-355",
+      "parentName": "ניתוב משימות",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Inna Miller Sherman"
+    },
+    {
       "key": "MVS-4221",
       "parent": "MVS-1358",
       "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
@@ -740,16 +730,6 @@
       "status": "Queue",
       "effort": 8,
       "remaining": 8,
-      "assignee": null
-    },
-    {
-      "key": "MVS-3713",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 2,
-      "remaining": 2,
       "assignee": "Idan Abutbul"
     },
     {
@@ -757,10 +737,10 @@
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 6,
-      "remaining": 6,
-      "assignee": null
+      "remaining": 3,
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-3704",
