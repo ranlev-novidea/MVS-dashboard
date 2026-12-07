@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-07T00:58:25.559Z",
-  "totalTickets": 90,
+  "lastUpdated": "2026-12-07T09:40:27.241Z",
+  "totalTickets": 91,
   "tickets": [
+    {
+      "key": "MVS-4937",
+      "parent": "MVS-1500",
+      "parentName": "בקרת גביה/פרמיה ראשונה",
+      "priority": "3 - Medium",
+      "status": "In Development",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Idan Abutbul"
+    },
     {
       "key": "MVS-4936",
       "parent": "MVS-1458",
@@ -737,10 +747,10 @@
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 2,
       "remaining": 2,
-      "assignee": null
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-3706",
