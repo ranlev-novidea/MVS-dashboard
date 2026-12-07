@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T18:33:02.353Z",
-  "totalTickets": 92,
+  "lastUpdated": "2026-12-07T00:58:25.559Z",
+  "totalTickets": 90,
   "tickets": [
     {
       "key": "MVS-4936",
@@ -393,16 +393,6 @@
       "assignee": null
     },
     {
-      "key": "MVS-4694",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 4,
-      "remaining": 4,
-      "assignee": "Idan Abutbul"
-    },
-    {
       "key": "MVS-4692",
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
@@ -781,16 +771,6 @@
       "effort": 10,
       "remaining": 10,
       "assignee": null
-    },
-    {
-      "key": "MVS-3692",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 5.52,
-      "remaining": 3.52,
-      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-3684",
