@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-08T09:55:06.436Z",
-  "totalTickets": 93,
+  "lastUpdated": "2026-12-08T21:45:57.735Z",
+  "totalTickets": 94,
   "tickets": [
+    {
+      "key": "MVS-4951",
+      "parent": "MVS-355",
+      "parentName": "ניתוב משימות",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Inna Miller Sherman"
+    },
     {
       "key": "MVS-4936",
       "parent": "MVS-1458",
@@ -178,8 +188,8 @@
       "parentName": "Custom Email Service (NCES) Implementation",
       "priority": "3 - Medium",
       "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 16,
+      "remaining": 16,
       "assignee": "Yehudit Kahaner"
     },
     {
@@ -413,6 +423,16 @@
       "assignee": null
     },
     {
+      "key": "MVS-4692",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "3 - Medium",
+      "status": "Pause",
+      "effort": 4,
+      "remaining": 3.5,
+      "assignee": "Liat Gershgoren"
+    },
+    {
       "key": "MVS-4663",
       "parent": "MVS-1718",
       "parentName": "מסע משתמש",
@@ -570,7 +590,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4415",
@@ -769,17 +789,7 @@
       "priority": "3 - Medium",
       "status": "In Development",
       "effort": 8,
-      "remaining": 8,
-      "assignee": "Idan Abutbul"
-    },
-    {
-      "key": "MVS-3706",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 6,
-      "remaining": 3,
+      "remaining": 6.75,
       "assignee": "Idan Abutbul"
     },
     {
