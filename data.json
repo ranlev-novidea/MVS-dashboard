@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-07T23:36:49.768Z",
-  "totalTickets": 89,
+  "lastUpdated": "2026-12-08T09:55:06.436Z",
+  "totalTickets": 93,
   "tickets": [
     {
       "key": "MVS-4936",
@@ -111,6 +111,16 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
+    },
+    {
+      "key": "MVS-4887",
+      "parent": "MVS-355",
+      "parentName": "ניתוב משימות",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Inna Miller Sherman"
     },
     {
       "key": "MVS-4882",
@@ -300,6 +310,16 @@
       "status": "Pause",
       "effort": 0,
       "remaining": 0,
+      "assignee": "Haim Hatuka"
+    },
+    {
+      "key": "MVS-4785",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "3 - Medium",
+      "status": "In Development",
+      "effort": 10,
+      "remaining": 10,
       "assignee": "Haim Hatuka"
     },
     {
@@ -643,6 +663,26 @@
       "assignee": null
     },
     {
+      "key": "MVS-4249",
+      "parent": "MVS-355",
+      "parentName": "ניתוב משימות",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Inna Miller Sherman"
+    },
+    {
+      "key": "MVS-4247",
+      "parent": "MVS-355",
+      "parentName": "ניתוב משימות",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Inna Miller Sherman"
+    },
+    {
       "key": "MVS-4244",
       "parent": "MVS-355",
       "parentName": "ניתוב משימות",
@@ -727,7 +767,7 @@
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 8,
       "remaining": 8,
       "assignee": "Idan Abutbul"
