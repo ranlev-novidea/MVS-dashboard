@@ -1,9 +1,19 @@
 {
-  "lastUpdated": "2026-12-09T22:04:27.549Z",
+  "lastUpdated": "2026-12-10T11:04:36.293Z",
   "totalTickets": 96,
   "tickets": [
     {
-      "key": "MVS-4960",
+      "key": "MVS-4964",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Moran Mochly Raz"
+    },
+    {
+      "key": "MVS-4961",
       "parent": null,
       "parentName": null,
       "priority": "3 - Medium",
@@ -23,21 +33,11 @@
       "assignee": "Yehudit Kahaner"
     },
     {
-      "key": "MVS-4958",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Yehudit Kahaner"
-    },
-    {
       "key": "MVS-4956",
       "parent": null,
       "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
+      "priority": "2 - High",
+      "status": "Failed QA",
       "effort": 0,
       "remaining": 0,
       "assignee": "Yehudit Kahaner"
@@ -219,7 +219,7 @@
       "priority": "3 - Medium",
       "status": "In Development",
       "effort": 16,
-      "remaining": 14,
+      "remaining": 13.5,
       "assignee": "Yehudit Kahaner"
     },
     {
