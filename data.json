@@ -1,7 +1,47 @@
 {
-  "lastUpdated": "2026-12-10T11:04:36.293Z",
-  "totalTickets": 96,
+  "lastUpdated": "2026-12-11T05:20:25.625Z",
+  "totalTickets": 99,
   "tickets": [
+    {
+      "key": "MVS-4971",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4970",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4969",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4968",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
     {
       "key": "MVS-4964",
       "parent": null,
@@ -11,6 +51,16 @@
       "effort": 0,
       "remaining": 0,
       "assignee": "Moran Mochly Raz"
+    },
+    {
+      "key": "MVS-4962",
+      "parent": "MVS-1358",
+      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
+      "priority": "3 - Medium",
+      "status": "In Development",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Simona Shifrin"
     },
     {
       "key": "MVS-4961",
@@ -26,18 +76,8 @@
       "key": "MVS-4959",
       "parent": null,
       "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Yehudit Kahaner"
-    },
-    {
-      "key": "MVS-4956",
-      "parent": null,
-      "parentName": null,
       "priority": "2 - High",
-      "status": "Failed QA",
+      "status": "Pause",
       "effort": 0,
       "remaining": 0,
       "assignee": "Yehudit Kahaner"
@@ -211,16 +251,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": "Simona Shifrin"
-    },
-    {
-      "key": "MVS-4853",
-      "parent": "MVS-4851",
-      "parentName": "Custom Email Service (NCES) Implementation",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 16,
-      "remaining": 13.5,
-      "assignee": "Yehudit Kahaner"
     },
     {
       "key": "MVS-4839",
