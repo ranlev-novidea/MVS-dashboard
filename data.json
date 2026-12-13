@@ -1,7 +1,67 @@
 {
-  "lastUpdated": "2026-12-13T05:03:38.511Z",
-  "totalTickets": 99,
+  "lastUpdated": "2026-12-13T20:56:25.183Z",
+  "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-4982",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "In Development",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Idan Abutbul"
+    },
+    {
+      "key": "MVS-4980",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4979",
+      "parent": "MVS-2990",
+      "parentName": "החזרת צעד מסוכן - אפיון חדש",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4978",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4976",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4974",
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
     {
       "key": "MVS-4971",
       "parent": null,
@@ -14,16 +74,6 @@
     },
     {
       "key": "MVS-4970",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4969",
       "parent": null,
       "parentName": null,
       "priority": "3 - Medium",
@@ -63,16 +113,6 @@
       "assignee": "Simona Shifrin"
     },
     {
-      "key": "MVS-4961",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Yehudit Kahaner"
-    },
-    {
       "key": "MVS-4959",
       "parent": null,
       "parentName": null,
@@ -81,16 +121,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": "Yehudit Kahaner"
-    },
-    {
-      "key": "MVS-4951",
-      "parent": "MVS-355",
-      "parentName": "ניתוב משימות",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
     },
     {
       "key": "MVS-4926",
@@ -198,8 +228,8 @@
       "parentName": "ניתוב משימות",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 4,
+      "remaining": 4,
       "assignee": null
     },
     {
@@ -389,7 +419,7 @@
       "priority": "3 - Medium",
       "status": "In Development",
       "effort": 10,
-      "remaining": 10,
+      "remaining": 9.75,
       "assignee": "Haim Hatuka"
     },
     {
@@ -477,20 +507,10 @@
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 7.04,
-      "remaining": 7.04,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4692",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
       "status": "In Development",
-      "effort": 4,
-      "remaining": 3.5,
-      "assignee": "Haim Hatuka"
+      "effort": 7.04,
+      "remaining": 2.28,
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4663",
@@ -738,8 +758,8 @@
       "parentName": "ניתוב משימות",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 7.04,
+      "remaining": 7.04,
       "assignee": null
     },
     {
@@ -748,18 +768,8 @@
       "parentName": "ניתוב משימות",
       "priority": "3 - Medium",
       "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4244",
-      "parent": "MVS-355",
-      "parentName": "ניתוב משימות",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 2.48,
+      "remaining": 2.48,
       "assignee": null
     },
     {
@@ -833,13 +843,33 @@
       "assignee": "Shira Sapir Halili"
     },
     {
-      "key": "MVS-3764",
+      "key": "MVS-3897",
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 8,
-      "remaining": 8,
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-3873",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Liat Gershgoren"
+    },
+    {
+      "key": "MVS-3870",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "3 - Medium",
+      "status": "Failed QA",
+      "effort": 4.96,
+      "remaining": 3.96,
       "assignee": "Idan Abutbul"
     },
     {
@@ -851,16 +881,6 @@
       "effort": 12,
       "remaining": 12,
       "assignee": "Yael Haba"
-    },
-    {
-      "key": "MVS-3695",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 10,
-      "remaining": 10,
-      "assignee": null
     },
     {
       "key": "MVS-3684",
@@ -911,6 +931,16 @@
       "effort": 4.96,
       "remaining": 4.96,
       "assignee": null
+    },
+    {
+      "key": "MVS-3225",
+      "parent": "MVS-135",
+      "parentName": "טכני טיפול בריג'קט מיצרן",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 2.48,
+      "remaining": 2.48,
+      "assignee": "Inna Miller Sherman"
     },
     {
       "key": "MVS-2875",
@@ -970,26 +1000,6 @@
       "status": "Pause",
       "effort": 6,
       "remaining": 6,
-      "assignee": "Dana Ditlzwig"
-    },
-    {
-      "key": "MVS-1676",
-      "parent": "MVS-110",
-      "parentName": " הקמת תהליך תפעול הצעה פיננסית ופנסיונית",
-      "priority": "3 - Medium",
-      "status": "Pause",
-      "effort": 2.48,
-      "remaining": 2.48,
-      "assignee": "Dana Ditlzwig"
-    },
-    {
-      "key": "MVS-1535",
-      "parent": "MVS-1100",
-      "parentName": "ניהול פוליסות",
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
       "assignee": "Dana Ditlzwig"
     }
   ]
