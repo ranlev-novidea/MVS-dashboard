@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-13T20:56:25.183Z",
+  "lastUpdated": "2026-12-14T09:22:59.703Z",
   "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-4987",
+      "parent": null,
+      "parentName": null,
+      "priority": "1 - Critical",
+      "status": "In Development",
+      "effort": 4,
+      "remaining": 4,
+      "assignee": "Yehudit Kahaner"
+    },
     {
       "key": "MVS-4982",
       "parent": null,
@@ -100,7 +110,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Moran Mochly Raz"
+      "assignee": "Natan Dolev"
     },
     {
       "key": "MVS-4962",
@@ -503,16 +513,6 @@
       "assignee": null
     },
     {
-      "key": "MVS-4695",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 7.04,
-      "remaining": 2.28,
-      "assignee": "Idan Abutbul"
-    },
-    {
       "key": "MVS-4663",
       "parent": "MVS-1718",
       "parentName": "מסע משתמש",
@@ -767,10 +767,10 @@
       "parent": "MVS-355",
       "parentName": "ניתוב משימות",
       "priority": "3 - Medium",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 2.48,
-      "remaining": 2.48,
-      "assignee": null
+      "remaining": 1.98,
+      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4221",
