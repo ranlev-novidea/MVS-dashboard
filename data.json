@@ -1,7 +1,57 @@
 {
-  "lastUpdated": "2026-12-15T07:21:05.385Z",
+  "lastUpdated": "2026-12-16T03:29:08.143Z",
   "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-5032",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Idan Abutbul"
+    },
+    {
+      "key": "MVS-5029",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Natan Dolev"
+    },
+    {
+      "key": "MVS-5028",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Natan Dolev"
+    },
+    {
+      "key": "MVS-5027",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Natan Dolev"
+    },
+    {
+      "key": "MVS-5025",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Natan Dolev"
+    },
     {
       "key": "MVS-5014",
       "parent": null,
@@ -54,9 +104,9 @@
     },
     {
       "key": "MVS-5006",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
+      "parent": "MVS-1358",
+      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
+      "priority": "1 - Critical",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
@@ -84,9 +134,9 @@
     },
     {
       "key": "MVS-4980",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
+      "parent": "MVS-1358",
+      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
+      "priority": "2 - High",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
@@ -104,9 +154,9 @@
     },
     {
       "key": "MVS-4978",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
+      "parent": "MVS-1358",
+      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
+      "priority": "1 - Critical",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
@@ -154,8 +204,8 @@
     },
     {
       "key": "MVS-4968",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1358",
+      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
       "priority": "1 - Critical",
       "status": "Queue",
       "effort": 0,
@@ -190,7 +240,7 @@
       "status": "Pause",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Yehudit Kahaner"
+      "assignee": "Natan Dolev"
     },
     {
       "key": "MVS-4926",
@@ -310,7 +360,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Inna Miller Sherman"
+      "assignee": null
     },
     {
       "key": "MVS-4874",
@@ -416,11 +466,11 @@
       "key": "MVS-4824",
       "parent": "MVS-50",
       "parentName": "תשתית",
-      "priority": "3 - Medium",
+      "priority": "2 - High",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Haim Hatuka"
     },
     {
       "key": "MVS-4818",
@@ -561,6 +611,16 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
+    },
+    {
+      "key": "MVS-4695",
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
+      "priority": "3 - Medium",
+      "status": "Failed QA",
+      "effort": 7.04,
+      "remaining": 0.78,
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4663",
@@ -813,16 +873,6 @@
       "assignee": null
     },
     {
-      "key": "MVS-4249",
-      "parent": "MVS-355",
-      "parentName": "ניתוב משימות",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 7.04,
-      "remaining": 7.04,
-      "assignee": null
-    },
-    {
       "key": "MVS-4221",
       "parent": "MVS-1358",
       "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
@@ -913,16 +963,6 @@
       "assignee": null
     },
     {
-      "key": "MVS-3897",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Idan Abutbul"
-    },
-    {
       "key": "MVS-3893",
       "parent": "MVS-1950",
       "parentName": "ביטול/גניזת פוליסה/הצעה ",
@@ -954,46 +994,6 @@
     },
     {
       "key": "MVS-3857",
-      "parent": "MVS-1950",
-      "parentName": "ביטול/גניזת פוליסה/הצעה ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-3856",
-      "parent": "MVS-1950",
-      "parentName": "ביטול/גניזת פוליסה/הצעה ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-3851",
-      "parent": "MVS-1950",
-      "parentName": "ביטול/גניזת פוליסה/הצעה ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 8,
-      "remaining": 8,
-      "assignee": null
-    },
-    {
-      "key": "MVS-3849",
-      "parent": "MVS-1950",
-      "parentName": "ביטול/גניזת פוליסה/הצעה ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 4.96,
-      "remaining": 4.96,
-      "assignee": null
-    },
-    {
-      "key": "MVS-3848",
       "parent": "MVS-1950",
       "parentName": "ביטול/גניזת פוליסה/הצעה ",
       "priority": "3 - Medium",
