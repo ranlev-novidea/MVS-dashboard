@@ -1,7 +1,57 @@
 {
-  "lastUpdated": "2026-12-16T03:29:08.143Z",
+  "lastUpdated": "2026-12-16T15:05:42.135Z",
   "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-5048",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-5046",
+      "parent": "MVS-3250",
+      "parentName": "קשרי העסקה",
+      "priority": "2 - High",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Yehudit Kahaner"
+    },
+    {
+      "key": "MVS-5045",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-5043",
+      "parent": "MVS-82",
+      "parentName": "הקמת אובייקטים חדשים",
+      "priority": "2 - High",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-5042",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
     {
       "key": "MVS-5032",
       "parent": null,
@@ -14,8 +64,8 @@
     },
     {
       "key": "MVS-5029",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -24,8 +74,8 @@
     },
     {
       "key": "MVS-5028",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -34,8 +84,8 @@
     },
     {
       "key": "MVS-5027",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -44,8 +94,8 @@
     },
     {
       "key": "MVS-5025",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -53,9 +103,29 @@
       "assignee": "Natan Dolev"
     },
     {
+      "key": "MVS-5024",
+      "parent": "MVS-5008",
+      "parentName": "שחלוף תוספות",
+      "priority": "3 - Medium",
+      "status": "In Development",
+      "effort": 8,
+      "remaining": 8,
+      "assignee": "Saar Gisher"
+    },
+    {
+      "key": "MVS-5023",
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
+      "priority": "3 - Medium",
+      "status": "Failed QA",
+      "effort": 0.96,
+      "remaining": 0.96,
+      "assignee": "Yehudit Kahaner"
+    },
+    {
       "key": "MVS-5014",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -103,16 +173,6 @@
       "assignee": null
     },
     {
-      "key": "MVS-5006",
-      "parent": "MVS-1358",
-      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
-      "priority": "1 - Critical",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
       "key": "MVS-5001",
       "parent": null,
       "parentName": null,
@@ -123,9 +183,39 @@
       "assignee": null
     },
     {
+      "key": "MVS-4993",
+      "parent": "MVS-3310",
+      "parentName": "ביטול ניוד משימור",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4992",
+      "parent": "MVS-2990",
+      "parentName": "החזרת צעד מסוכן - אפיון חדש",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4991",
+      "parent": "MVS-3310",
+      "parentName": "ביטול ניוד משימור",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
       "key": "MVS-4989",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-3310",
+      "parentName": "ביטול ניוד משימור",
       "priority": "2 - High",
       "status": "Queue",
       "effort": 0,
@@ -147,16 +237,6 @@
       "parent": "MVS-2990",
       "parentName": "החזרת צעד מסוכן - אפיון חדש",
       "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4978",
-      "parent": "MVS-1358",
-      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
-      "priority": "1 - Critical",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
@@ -203,19 +283,9 @@
       "assignee": null
     },
     {
-      "key": "MVS-4968",
-      "parent": "MVS-1358",
-      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
-      "priority": "1 - Critical",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
       "key": "MVS-4964",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -234,8 +304,8 @@
     },
     {
       "key": "MVS-4959",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "2 - High",
       "status": "Pause",
       "effort": 0,
@@ -317,16 +387,6 @@
       "parent": "MVS-1458",
       "parentName": "הסבות",
       "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4889",
-      "parent": "MVS-1687",
-      "parentName": "מידור ישויות ומעסיקים",
-      "priority": "2 - High",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
@@ -423,16 +483,6 @@
       "assignee": null
     },
     {
-      "key": "MVS-4835",
-      "parent": "MVS-3310",
-      "parentName": "ביטול ניוד משימור",
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
       "key": "MVS-4832",
       "parent": "MVS-135",
       "parentName": "טכני טיפול בריג'קט מיצרן",
@@ -461,16 +511,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
-    },
-    {
-      "key": "MVS-4824",
-      "parent": "MVS-50",
-      "parentName": "תשתית",
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Haim Hatuka"
     },
     {
       "key": "MVS-4818",
@@ -611,16 +651,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
-    },
-    {
-      "key": "MVS-4695",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "Failed QA",
-      "effort": 7.04,
-      "remaining": 0.78,
-      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4663",
@@ -964,36 +994,6 @@
     },
     {
       "key": "MVS-3893",
-      "parent": "MVS-1950",
-      "parentName": "ביטול/גניזת פוליסה/הצעה ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-3873",
-      "parent": "MVS-3003",
-      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Liat Gershgoren"
-    },
-    {
-      "key": "MVS-3865",
-      "parent": "MVS-1950",
-      "parentName": "ביטול/גניזת פוליסה/הצעה ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-3857",
       "parent": "MVS-1950",
       "parentName": "ביטול/גניזת פוליסה/הצעה ",
       "priority": "3 - Medium",
