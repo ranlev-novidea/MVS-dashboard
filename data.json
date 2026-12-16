@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-16T15:05:42.135Z",
+  "lastUpdated": "2026-12-16T22:54:06.765Z",
   "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-5049",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
     {
       "key": "MVS-5048",
       "parent": null,
@@ -513,6 +523,16 @@
       "assignee": null
     },
     {
+      "key": "MVS-4824",
+      "parent": "MVS-50",
+      "parentName": "תשתית",
+      "priority": "2 - High",
+      "status": "In Development",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Haim Hatuka"
+    },
+    {
       "key": "MVS-4818",
       "parent": "MVS-135",
       "parentName": "טכני טיפול בריג'קט מיצרן",
@@ -903,6 +923,16 @@
       "assignee": null
     },
     {
+      "key": "MVS-4244",
+      "parent": "MVS-355",
+      "parentName": "ניתוב משימות",
+      "priority": "3 - Medium",
+      "status": "Failed QA",
+      "effort": 4.96,
+      "remaining": 0.96,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
       "key": "MVS-4221",
       "parent": "MVS-1358",
       "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
@@ -971,36 +1001,6 @@
       "effort": 2.48,
       "remaining": 2.23,
       "assignee": "Shira Sapir Halili"
-    },
-    {
-      "key": "MVS-3930",
-      "parent": "MVS-1950",
-      "parentName": "ביטול/גניזת פוליסה/הצעה ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-3918",
-      "parent": "MVS-1950",
-      "parentName": "ביטול/גניזת פוליסה/הצעה ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 3.04,
-      "remaining": 3.04,
-      "assignee": null
-    },
-    {
-      "key": "MVS-3893",
-      "parent": "MVS-1950",
-      "parentName": "ביטול/גניזת פוליסה/הצעה ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
     }
   ]
 }
