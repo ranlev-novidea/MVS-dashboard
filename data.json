@@ -1,7 +1,67 @@
 {
-  "lastUpdated": "2026-12-17T03:01:09.198Z",
+  "lastUpdated": "2026-12-17T10:46:23.698Z",
   "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-5056",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-5055",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-5054",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-5053",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-5051",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-5050",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
     {
       "key": "MVS-5049",
       "parent": null,
@@ -23,14 +83,14 @@
       "assignee": null
     },
     {
-      "key": "MVS-5046",
+      "key": "MVS-5047",
       "parent": "MVS-3250",
       "parentName": "קשרי העסקה",
       "priority": "2 - High",
-      "status": "Queue",
+      "status": "Pause",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Yehudit Kahaner"
+      "assignee": "Simona Shifrin"
     },
     {
       "key": "MVS-5045",
@@ -61,6 +121,16 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
+    },
+    {
+      "key": "MVS-5039",
+      "parent": "MVS-1458",
+      "parentName": "הסבות",
+      "priority": "2 - High",
+      "status": "In Development",
+      "effort": 3.04,
+      "remaining": 3.04,
+      "assignee": "Yehudit Kahaner"
     },
     {
       "key": "MVS-5032",
@@ -197,10 +267,10 @@
       "parent": "MVS-3310",
       "parentName": "ביטול ניוד משימור",
       "priority": "3 - Medium",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Simona Shifrin"
     },
     {
       "key": "MVS-4992",
@@ -323,6 +393,16 @@
       "assignee": "Natan Dolev"
     },
     {
+      "key": "MVS-4951",
+      "parent": "MVS-355",
+      "parentName": "ניתוב משימות",
+      "priority": "3 - Medium",
+      "status": "Failed QA",
+      "effort": 2.48,
+      "remaining": 0.73,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
       "key": "MVS-4926",
       "parent": "MVS-1458",
       "parentName": "הסבות",
@@ -411,6 +491,16 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
+    },
+    {
+      "key": "MVS-4887",
+      "parent": "MVS-355",
+      "parentName": "ניתוב משימות",
+      "priority": "3 - Medium",
+      "status": "Failed QA",
+      "effort": 4,
+      "remaining": 1.75,
+      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4882",
@@ -800,7 +890,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Yehudit Kahaner"
     },
     {
       "key": "MVS-4483",
@@ -911,96 +1001,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": "Liat Gershgoren"
-    },
-    {
-      "key": "MVS-4259",
-      "parent": "MVS-50",
-      "parentName": "תשתית",
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 1.52,
-      "remaining": 1.52,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4244",
-      "parent": "MVS-355",
-      "parentName": "ניתוב משימות",
-      "priority": "3 - Medium",
-      "status": "Failed QA",
-      "effort": 4.96,
-      "remaining": 0.96,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
-      "key": "MVS-4221",
-      "parent": "MVS-1358",
-      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
-      "priority": "3 - Medium",
-      "status": "Pause",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Moran Mochly Raz"
-    },
-    {
-      "key": "MVS-4219",
-      "parent": "MVS-110",
-      "parentName": " הקמת תהליך תפעול הצעה פיננסית ופנסיונית",
-      "priority": "2 - High",
-      "status": "Pause",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Moran Mochly Raz"
-    },
-    {
-      "key": "MVS-4205",
-      "parent": "MVS-1180",
-      "parentName": "הקמת תשתית למודול הרשאות",
-      "priority": "3 - Medium",
-      "status": "Pause",
-      "effort": 4.96,
-      "remaining": 3.21,
-      "assignee": "Moran Mochly Raz"
-    },
-    {
-      "key": "MVS-4136",
-      "parent": "MVS-50",
-      "parentName": "תשתית",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4130",
-      "parent": "MVS-50",
-      "parentName": "תשתית",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4117",
-      "parent": "MVS-2053",
-      "parentName": "ניהול מיילים",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Natan Dolev"
-    },
-    {
-      "key": "MVS-3975",
-      "parent": "MVS-50",
-      "parentName": "תשתית",
-      "priority": "4 - Low",
-      "status": "In Development",
-      "effort": 2.48,
-      "remaining": 2.23,
-      "assignee": "Shira Sapir Halili"
     }
   ]
 }
