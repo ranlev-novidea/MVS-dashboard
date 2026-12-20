@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T01:41:05.564Z",
+  "lastUpdated": "2026-12-20T07:37:26.796Z",
   "totalTickets": 100,
   "tickets": [
     {
@@ -549,7 +549,7 @@
       "priority": "2 - High",
       "status": "In Development",
       "effort": 28,
-      "remaining": 27.25,
+      "remaining": 26.25,
       "assignee": "Haim Hatuka"
     },
     {
