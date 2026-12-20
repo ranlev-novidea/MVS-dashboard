@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-20T14:04:48.520Z",
+  "lastUpdated": "2026-12-20T19:03:10.545Z",
   "totalTickets": 100,
   "tickets": [
     {
-      "key": "MVS-5082",
+      "key": "MVS-5084",
       "parent": null,
       "parentName": null,
       "priority": "3 - Medium",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Simona Shifrin"
+      "assignee": "Saar Gisher"
     },
     {
       "key": "MVS-5081",
