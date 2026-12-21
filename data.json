@@ -1,7 +1,27 @@
 {
-  "lastUpdated": "2026-12-21T12:36:20.792Z",
+  "lastUpdated": "2026-12-21T21:26:51.940Z",
   "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-5098",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Saar Gisher"
+    },
+    {
+      "key": "MVS-5093",
+      "parent": "MVS-1687",
+      "parentName": "מידור ישויות ומעסיקים",
+      "priority": "2 - High",
+      "status": "Queue",
+      "effort": 0.96,
+      "remaining": 0.96,
+      "assignee": null
+    },
     {
       "key": "MVS-5091",
       "parent": "MVS-226",
@@ -41,16 +61,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
-    },
-    {
-      "key": "MVS-5053",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-5051",
@@ -120,7 +130,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Natan Dolev"
+      "assignee": "Yehudit Kahaner"
     },
     {
       "key": "MVS-5028",
@@ -150,7 +160,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Natan Dolev"
+      "assignee": "Simona Shifrin"
     },
     {
       "key": "MVS-5023",
@@ -250,7 +260,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Haim Hatuka"
     },
     {
       "key": "MVS-4989",
@@ -260,7 +270,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Haim Hatuka"
     },
     {
       "key": "MVS-4980",
@@ -370,7 +380,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Yehudit Kahaner"
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4924",
@@ -380,7 +390,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Yehudit Kahaner"
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4923",
@@ -390,7 +400,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Yehudit Kahaner"
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4922",
@@ -400,7 +410,7 @@
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Yehudit Kahaner"
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4914",
@@ -420,7 +430,7 @@
       "status": "Failed QA",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Yehudit Kahaner"
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4899",
@@ -559,7 +569,7 @@
       "priority": "2 - High",
       "status": "In Development",
       "effort": 28,
-      "remaining": 26.25,
+      "remaining": 25.5,
       "assignee": "Haim Hatuka"
     },
     {
@@ -941,16 +951,6 @@
       "effort": 1.52,
       "remaining": 1.52,
       "assignee": null
-    },
-    {
-      "key": "MVS-4249",
-      "parent": "MVS-355",
-      "parentName": "ניתוב משימות",
-      "priority": "3 - Medium",
-      "status": "Failed QA",
-      "effort": 7.04,
-      "remaining": 2.79,
-      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-4221",
