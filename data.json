@@ -1,7 +1,27 @@
 {
-  "lastUpdated": "2026-12-23T03:05:25.758Z",
+  "lastUpdated": "2026-12-23T11:10:30.055Z",
   "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-5121",
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
+      "priority": "2 - High",
+      "status": "In Development",
+      "effort": 8,
+      "remaining": 8,
+      "assignee": "Moran Mochly Raz"
+    },
+    {
+      "key": "MVS-5119",
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
+      "priority": "1 - Critical",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
     {
       "key": "MVS-5115",
       "parent": null,
@@ -124,13 +144,13 @@
     },
     {
       "key": "MVS-5049",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-3310",
+      "parentName": "ביטול ניוד משימור",
       "priority": "3 - Medium",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 0,
       "remaining": 0,
-      "assignee": null
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-5047",
@@ -287,10 +307,10 @@
       "parent": "MVS-3310",
       "parentName": "ביטול ניוד משימור",
       "priority": "2 - High",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Haim Hatuka"
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4980",
@@ -301,16 +321,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
-    },
-    {
-      "key": "MVS-4979",
-      "parent": "MVS-2990",
-      "parentName": "החזרת צעד מסוכן - אפיון חדש",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4976",
@@ -990,16 +1000,6 @@
       "status": "Pause",
       "effort": 0,
       "remaining": 0,
-      "assignee": "Moran Mochly Raz"
-    },
-    {
-      "key": "MVS-4205",
-      "parent": "MVS-1180",
-      "parentName": "הקמת תשתית למודול הרשאות",
-      "priority": "3 - Medium",
-      "status": "Pause",
-      "effort": 4.96,
-      "remaining": 3.21,
       "assignee": "Moran Mochly Raz"
     }
   ]
