@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-23T18:40:49.291Z",
+  "lastUpdated": "2026-12-23T23:39:08.117Z",
   "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-5138",
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
+      "priority": "2 - High",
+      "status": "In Development",
+      "effort": 32,
+      "remaining": 27.75,
+      "assignee": "Yehudit Kahaner"
+    },
     {
       "key": "MVS-5136",
       "parent": "MVS-1950",
@@ -991,16 +1001,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": "Liat Gershgoren"
-    },
-    {
-      "key": "MVS-4259",
-      "parent": "MVS-50",
-      "parentName": "תשתית",
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 1.52,
-      "remaining": 1.52,
-      "assignee": null
     }
   ]
 }
