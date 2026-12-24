@@ -1,41 +1,51 @@
 {
-  "lastUpdated": "2026-12-24T12:12:45.496Z",
+  "lastUpdated": "2026-12-24T19:24:13.597Z",
   "totalTickets": 100,
   "tickets": [
     {
+      "key": "MVS-5153",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
+      "key": "MVS-5150",
+      "parent": "MVS-3310",
+      "parentName": "ביטול ניוד משימור",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Idan Abutbul"
+    },
+    {
+      "key": "MVS-5149",
+      "parent": "MVS-3310",
+      "parentName": "ביטול ניוד משימור",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Idan Abutbul"
+    },
+    {
+      "key": "MVS-5148",
+      "parent": "MVS-3310",
+      "parentName": "ביטול ניוד משימור",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Idan Abutbul"
+    },
+    {
       "key": "MVS-5146",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
-      "key": "MVS-5145",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
-      "key": "MVS-5144",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
-      "key": "MVS-5142",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1950",
+      "parentName": "ביטול/גניזת פוליסה/הצעה ",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -59,7 +69,7 @@
       "priority": "2 - High",
       "status": "In Development",
       "effort": 32,
-      "remaining": 27.75,
+      "remaining": 27.5,
       "assignee": "Yehudit Kahaner"
     },
     {
@@ -117,7 +127,7 @@
       "parent": null,
       "parentName": null,
       "priority": "3 - Medium",
-      "status": "In Development",
+      "status": "Failed QA",
       "effort": 0,
       "remaining": 0,
       "assignee": "Shira Sapir Halili"
@@ -927,9 +937,9 @@
       "parent": "MVS-110",
       "parentName": " הקמת תהליך תפעול הצעה פיננסית ופנסיונית",
       "priority": "2 - High",
-      "status": "Pause",
+      "status": "In Development",
       "effort": 4.96,
-      "remaining": 4.96,
+      "remaining": 2.21,
       "assignee": "Idan Abutbul"
     },
     {
@@ -987,16 +997,6 @@
       "parent": "MVS-1854",
       "parentName": "החזרת צעד מסוכן",
       "priority": "4 - Low",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4363",
-      "parent": "MVS-226",
-      "parentName": "ממשק תוצרים",
-      "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
       "remaining": 0,
