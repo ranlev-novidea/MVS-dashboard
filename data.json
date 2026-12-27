@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T15:52:01.036Z",
+  "lastUpdated": "2026-12-27T20:22:11.138Z",
   "totalTickets": 100,
   "tickets": [
     {
@@ -177,7 +177,7 @@
       "parent": null,
       "parentName": null,
       "priority": "3 - Medium",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 0,
       "remaining": 0,
       "assignee": "Idan Abutbul"
@@ -238,8 +238,8 @@
       "parentName": null,
       "priority": "3 - Medium",
       "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
+      "effort": 3.04,
+      "remaining": 3.04,
       "assignee": "Idan Abutbul"
     },
     {
