@@ -1,7 +1,57 @@
 {
-  "lastUpdated": "2026-12-28T07:43:59.432Z",
+  "lastUpdated": "2026-12-28T18:34:46.719Z",
   "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-5187",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
+      "key": "MVS-5186",
+      "parent": "MVS-355",
+      "parentName": "ניתוב משימות",
+      "priority": "2 - High",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
+      "key": "MVS-5184",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
+      "key": "MVS-5183",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
+      "key": "MVS-5178",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "In Development",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
+    },
     {
       "key": "MVS-5171",
       "parent": "MVS-3003",
@@ -11,26 +61,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
-    },
-    {
-      "key": "MVS-5160",
-      "parent": "MVS-3310",
-      "parentName": "ביטול ניוד משימור",
-      "priority": "1 - Critical",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-5146",
-      "parent": "MVS-1950",
-      "parentName": "ביטול/גניזת פוליסה/הצעה ",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
     },
     {
       "key": "MVS-5139",
@@ -173,26 +203,6 @@
       "assignee": null
     },
     {
-      "key": "MVS-5085",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Idan Abutbul"
-    },
-    {
-      "key": "MVS-5079",
-      "parent": "MVS-226",
-      "parentName": "ממשק תוצרים",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
       "key": "MVS-5073",
       "parent": null,
       "parentName": null,
@@ -231,16 +241,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": null
-    },
-    {
-      "key": "MVS-5042",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 3.04,
-      "remaining": 3.04,
-      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-5032",
@@ -353,16 +353,6 @@
       "assignee": "Simona Shifrin"
     },
     {
-      "key": "MVS-4992",
-      "parent": "MVS-2990",
-      "parentName": "החזרת צעד מסוכן - אפיון חדש",
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Linda Zeagdone"
-    },
-    {
       "key": "MVS-4980",
       "parent": "MVS-1358",
       "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
@@ -441,16 +431,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": "Natan Dolev"
-    },
-    {
-      "key": "MVS-4926",
-      "parent": "MVS-1458",
-      "parentName": "הסבות",
-      "priority": "1 - Critical",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
     },
     {
       "key": "MVS-4925",
@@ -1001,6 +981,26 @@
       "effort": 0,
       "remaining": 0,
       "assignee": "Liat Gershgoren"
+    },
+    {
+      "key": "MVS-4259",
+      "parent": "MVS-50",
+      "parentName": "תשתית",
+      "priority": "2 - High",
+      "status": "Queue",
+      "effort": 1.52,
+      "remaining": 1.52,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4221",
+      "parent": "MVS-1358",
+      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
+      "priority": "3 - Medium",
+      "status": "Pause",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Moran Mochly Raz"
     }
   ]
 }
