@@ -1,7 +1,57 @@
 {
-  "lastUpdated": "2026-12-29T10:27:13.319Z",
+  "lastUpdated": "2026-12-29T18:30:32.739Z",
   "totalTickets": 100,
   "tickets": [
+    {
+      "key": "MVS-5204",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
+      "key": "MVS-5203",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-5202",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
+      "key": "MVS-5199",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-5197",
+      "parent": null,
+      "parentName": null,
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Shira Sapir Halili"
+    },
     {
       "key": "MVS-5196",
       "parent": null,
@@ -17,7 +67,7 @@
       "parent": null,
       "parentName": null,
       "priority": "3 - Medium",
-      "status": "Queue",
+      "status": "In Development",
       "effort": 0,
       "remaining": 0,
       "assignee": "Shira Sapir Halili"
@@ -117,10 +167,10 @@
       "parent": "MVS-3003",
       "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "2 - High",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
+      "status": "In Development",
+      "effort": 3.52,
+      "remaining": 3.52,
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-5139",
@@ -917,10 +967,10 @@
       "parent": "MVS-110",
       "parentName": " הקמת תהליך תפעול הצעה פיננסית ופנסיונית",
       "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
+      "status": "Pause",
+      "effort": 2.48,
+      "remaining": 0.98,
+      "assignee": "Idan Abutbul"
     },
     {
       "key": "MVS-4610",
@@ -948,56 +998,6 @@
       "parentName": "Mivtach - Product",
       "priority": "3 - Medium",
       "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4479",
-      "parent": "MVS-3850",
-      "parentName": "פוליסת יצרן",
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Inna Miller Sherman"
-    },
-    {
-      "key": "MVS-4445",
-      "parent": "MVS-135",
-      "parentName": "טכני טיפול בריג'קט מיצרן",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4415",
-      "parent": "MVS-757",
-      "parentName": "IFN - תיוק קבצים",
-      "priority": "2 - High",
-      "status": "Pause",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
-      "key": "MVS-4413",
-      "parent": "MVS-1419",
-      "parentName": "טיקטים כלליים",
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-4377",
-      "parent": "MVS-1980",
-      "parentName": "חוקת גביה",
-      "priority": "3 - Medium",
-      "status": "Queue",
       "effort": 0,
       "remaining": 0,
       "assignee": null
