@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T10:12:49.465Z",
+  "lastUpdated": "2026-12-31T18:24:14.229Z",
   "totalTickets": 100,
   "tickets": [
     {
@@ -33,16 +33,6 @@
       "assignee": "Idan Abutbul"
     },
     {
-      "key": "MVS-5228",
-      "parent": null,
-      "parentName": null,
-      "priority": "1 - Critical",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
       "key": "MVS-5226",
       "parent": null,
       "parentName": null,
@@ -51,36 +41,6 @@
       "effort": 0,
       "remaining": 0,
       "assignee": "Idan Abutbul"
-    },
-    {
-      "key": "MVS-5225",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-5224",
-      "parent": null,
-      "parentName": null,
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-5218",
-      "parent": "MVS-315",
-      "parentName": "בקרה מול יצרן",
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
     },
     {
       "key": "MVS-5212",
@@ -94,8 +54,8 @@
     },
     {
       "key": "MVS-5211",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-50",
+      "parentName": "תשתית",
       "priority": "3 - Medium",
       "status": "In Development",
       "effort": 0,
@@ -114,8 +74,8 @@
     },
     {
       "key": "MVS-5203",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -124,28 +84,8 @@
     },
     {
       "key": "MVS-5199",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
-      "key": "MVS-5197",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "In Development",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
-      "key": "MVS-5196",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2990",
+      "parentName": "החזרת צעד מסוכן - אפיון חדש",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -154,8 +94,8 @@
     },
     {
       "key": "MVS-5195",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "In Development",
       "effort": 0,
@@ -163,19 +103,9 @@
       "assignee": "Shira Sapir Halili"
     },
     {
-      "key": "MVS-5194",
-      "parent": "MVS-315",
-      "parentName": "בקרה מול יצרן",
-      "priority": "2 - High",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": null
-    },
-    {
       "key": "MVS-5193",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -184,8 +114,8 @@
     },
     {
       "key": "MVS-5192",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -194,8 +124,8 @@
     },
     {
       "key": "MVS-5191",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -204,8 +134,8 @@
     },
     {
       "key": "MVS-5187",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -214,18 +144,8 @@
     },
     {
       "key": "MVS-5184",
-      "parent": null,
-      "parentName": null,
-      "priority": "3 - Medium",
-      "status": "Queue",
-      "effort": 0,
-      "remaining": 0,
-      "assignee": "Shira Sapir Halili"
-    },
-    {
-      "key": "MVS-5183",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -234,8 +154,8 @@
     },
     {
       "key": "MVS-5178",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "In Development",
       "effort": 0,
@@ -244,8 +164,8 @@
     },
     {
       "key": "MVS-5177",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Failed QA",
       "effort": 0,
@@ -274,8 +194,8 @@
     },
     {
       "key": "MVS-5129",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -284,8 +204,8 @@
     },
     {
       "key": "MVS-5126",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2990",
+      "parentName": "החזרת צעד מסוכן - אפיון חדש",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -294,8 +214,8 @@
     },
     {
       "key": "MVS-5124",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-135",
+      "parentName": "טכני טיפול בריג'קט מיצרן",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -324,8 +244,8 @@
     },
     {
       "key": "MVS-5110",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -334,8 +254,8 @@
     },
     {
       "key": "MVS-5109",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-3003",
+      "parentName": "טיפול בממשק תוצרים: עד פוליסה מאושרת במערכת ",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -354,8 +274,8 @@
     },
     {
       "key": "MVS-5102",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1468",
+      "parentName": "שחלוף",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -364,8 +284,8 @@
     },
     {
       "key": "MVS-5101",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1468",
+      "parentName": "שחלוף",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -394,8 +314,8 @@
     },
     {
       "key": "MVS-5073",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1565",
+      "parentName": "פגישות UI עם מבטח",
       "priority": "4 - Low",
       "status": "Queue",
       "effort": 0,
@@ -404,8 +324,8 @@
     },
     {
       "key": "MVS-5051",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-3310",
+      "parentName": "ביטול ניוד משימור",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -434,8 +354,8 @@
     },
     {
       "key": "MVS-5032",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2990",
+      "parentName": "החזרת צעד מסוכן - אפיון חדש",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -473,16 +393,6 @@
       "assignee": "Natan Dolev"
     },
     {
-      "key": "MVS-5022",
-      "parent": "MVS-315",
-      "parentName": "בקרה מול יצרן",
-      "priority": "1 - Critical",
-      "status": "In Development",
-      "effort": 2.48,
-      "remaining": 2.48,
-      "assignee": "Idan Abutbul"
-    },
-    {
       "key": "MVS-5014",
       "parent": "MVS-2053",
       "parentName": "ניהול מיילים",
@@ -494,8 +404,8 @@
     },
     {
       "key": "MVS-5013",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -504,8 +414,8 @@
     },
     {
       "key": "MVS-5012",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-2053",
+      "parentName": "ניהול מיילים",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -514,8 +424,8 @@
     },
     {
       "key": "MVS-5009",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-315",
+      "parentName": "בקרה מול יצרן",
       "priority": "2 - High",
       "status": "Queue",
       "effort": 0,
@@ -524,8 +434,8 @@
     },
     {
       "key": "MVS-5007",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1358",
+      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -534,8 +444,8 @@
     },
     {
       "key": "MVS-5001",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1725",
+      "parentName": "הכנת כלים לאדמין",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -574,8 +484,8 @@
     },
     {
       "key": "MVS-4976",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1358",
+      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -594,8 +504,8 @@
     },
     {
       "key": "MVS-4971",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1358",
+      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -604,8 +514,8 @@
     },
     {
       "key": "MVS-4970",
-      "parent": null,
-      "parentName": null,
+      "parent": "MVS-1358",
+      "parentName": "פנסיה ותיקה - תהליך קבלת בעלות+מעקב לקבלת מענה למייל יוצא",
       "priority": "3 - Medium",
       "status": "Queue",
       "effort": 0,
@@ -998,6 +908,96 @@
       "parentName": "טכני טיפול בריג'קט מיצרן",
       "priority": "3 - Medium",
       "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4654",
+      "parent": "MVS-135",
+      "parentName": "טכני טיפול בריג'קט מיצרן",
+      "priority": "1 - Critical",
+      "status": "Pause",
+      "effort": 2.48,
+      "remaining": 1.73,
+      "assignee": "Inna Miller Sherman"
+    },
+    {
+      "key": "MVS-4644",
+      "parent": "MVS-50",
+      "parentName": "תשתית",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4640",
+      "parent": "MVS-3850",
+      "parentName": "פוליסת יצרן",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4634",
+      "parent": "MVS-3310",
+      "parentName": "ביטול ניוד משימור",
+      "priority": "3 - Medium",
+      "status": "Queue",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": null
+    },
+    {
+      "key": "MVS-4625",
+      "parent": "MVS-3850",
+      "parentName": "פוליסת יצרן",
+      "priority": "3 - Medium",
+      "status": "Pause",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Alon Segal"
+    },
+    {
+      "key": "MVS-4623",
+      "parent": "MVS-110",
+      "parentName": " הקמת תהליך תפעול הצעה פיננסית ופנסיונית",
+      "priority": "3 - Medium",
+      "status": "Pause",
+      "effort": 2.48,
+      "remaining": 0.98,
+      "assignee": "Idan Abutbul"
+    },
+    {
+      "key": "MVS-4610",
+      "parent": "MVS-226",
+      "parentName": "ממשק תוצרים",
+      "priority": "3 - Medium",
+      "status": "Pause",
+      "effort": 4,
+      "remaining": 3.45,
+      "assignee": "Shira Sapir Halili"
+    },
+    {
+      "key": "MVS-4568",
+      "parent": "MVS-135",
+      "parentName": "טכני טיפול בריג'קט מיצרן",
+      "priority": "1 - Critical",
+      "status": "In Development",
+      "effort": 0,
+      "remaining": 0,
+      "assignee": "Simona Shifrin"
+    },
+    {
+      "key": "MVS-4512",
+      "parent": "MVS-1093",
+      "parentName": "Mivtach - Product",
+      "priority": "3 - Medium",
+      "status": "In Development",
       "effort": 0,
       "remaining": 0,
       "assignee": null
